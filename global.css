@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .editorial-shadow {
+    box-shadow: 0 12px 32px rgba(30, 27, 24, 0.06);
+    elevation: 4;
+    shadow-color: rgba(30, 27, 24, 0.5);
+    shadow-offset: 0px 12px;
+    shadow-opacity: 0.06;
+    shadow-radius: 32px;
+  }
+}
